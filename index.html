@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Confecciones Arévalo - 57 años de Experiencia en Sastrería</title>
+    <meta name="description" content="Confecciones Arévalo, 57 años vistiendo a 3 generaciones con trajes a medida de la más alta calidad. Ternos, pantalones, camisas y chaquetas personalizadas en Ecuador.">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <!-- Added favicon and Open Graph meta tags -->
+    <link rel="icon" href="images/favicon.ico" type="image/x-icon">
+    <meta property="og:title" content="Confecciones Arevalo">
+    <meta property="og:description" content="Bienvenido a Confecciones Arevalo, disfruta nuestro servicio.">
+    <meta property="og:image" content="images/Imagen destacada.jpg">
+    <meta property="og:url" content="https://www.confeccionesarevalo.com">
+    <meta property="og:type" content="website">
+</head>
+<body>
+    <!-- Header Fijo -->
+    <header class="header" id="header">
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <img src="images/logo.jpg" alt="Confecciones Arévalo" class="logo-img">
+                </div>
+                
+                <!-- Menú hamburguesa -->
+                <button class="hamburger" id="hamburger" aria-label="Menú">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+                
+                <!-- Navegación -->
+                <nav class="nav" id="nav">
+                    <ul class="nav-list">
+                        <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                        <li><a href="#categorias" class="nav-link">Productos</a></li>
+                        <li><a href="#proceso" class="nav-link">Proceso</a></li>
+                        <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                        <li><a href="#outfits" class="nav-link">Ideas</a></li>
+                        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Updated header navigation for desktop mode -->
+                <nav class="nav-desktop" id="navDesktop">
+                    <ul class="nav-list">
+                        <li><a href="#categorias" class="nav-link">Productos</a></li>
+                        <li><a href="#proceso" class="nav-link">Proceso</a></li>
+                        <li><a href="#testimonios" class="nav-link">Testimonios</a></li>
+                        <li><a href="#outfits" class="nav-link">Ideas</a></li>
+                        <li><a href="#contacto" class="nav-link">Contacto</a></li>
+                    </ul>
+                </nav>
+                
+                <!-- Botón CTA -->
+                <a href="https://wa.me/593996976759?text=Hola,%20me%20interesa%20agendar%20una%20cita%20para%20un%20traje%20a%20medida" class="cta-btn" target="_blank">
+                    <i class="fab fa-whatsapp"></i>
+                    Agenda Turno
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Sección Hero -->
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <div class="hero-text">
+                <h1 class="hero-title">57 años de Experiencia</h1>
+                <p class="hero-subtitle">Vistiendo a 3 generaciones con la más alta calidad en sastrería</p>
+                <a href="https://wa.me/593996976759?text=Hola,%20me%20interesa%20agendar%20una%20llamada%20para%20conocer%20más%20sobre%20sus%20servicios" class="hero-cta" target="_blank">
+                    <i class="fas fa-phone"></i>
+                    Agenda una llamada
+                </a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <img src="images/hero_image.png" alt="Traje elegante Confecciones Arévalo" class="hero-img">
+        </div>
+    </section>
+
+    <!-- Sección de Categorías -->
+    <section class="categories" id="categorias">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestros Productos</h2>
+                <p class="section-subtitle">Cada pieza es única, diseñada especialmente para ti</p>
+            </div>
+            
+            <div class="category-tabs">
+                <button class="tab-btn active" data-category="ternos">Ternos</button>
+                <button class="tab-btn" data-category="pantalones">Pantalones</button>
+                <button class="tab-btn" data-category="camisas">Camisas</button>
+                <button class="tab-btn" data-category="chaquetas">Chaquetas</button>
+                <button class="tab-btn" data-category="accesorios">Accesorios</button>
+            </div>
+            
+            <div class="category-content">
+                <!-- Ternos -->
+                <div class="category-panel active" id="ternos">
+                    <div class="category-info">
+                        <div class="category-text">
+                            <h3>Ternos a Medida</h3>
+                            <p>Nuestros ternos son confeccionados con las mejores telas importadas y técnicas tradicionales de sastrería. Cada terno es único y se adapta perfectamente a tu figura y estilo personal.</p>
+                            <a href="https://wa.me/593996976759?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20los%20ternos%20a%20medida" class="category-cta" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                Consultar Ternos
+                            </a>
+                        </div>
+                        <div class="category-slider">
+                            <div class="slider-container">
+                                <img src="images/terno_image.png" alt="Terno a medida" class="slider-img active">
+                                <img src="images/hero_image.png" alt="Terno elegante" class="slider-img">
+                            </div>
+                            <div class="slider-controls">
+                                <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+                                <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Pantalones -->
+                <div class="category-panel" id="pantalones">
+                    <div class="category-info">
+                        <div class="category-text">
+                            <h3>Pantalones de Vestir</h3>
+                            <p>Pantalones confeccionados con precisión milimétrica. Corte perfecto, caída impecable y comodidad garantizada para cualquier ocasión formal o casual.</p>
+                            <a href="https://wa.me/593996976759?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20los%20pantalones%20a%20medida" class="category-cta" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                Consultar Pantalones
+                            </a>
+                        </div>
+                        <div class="category-slider">
+                            <div class="slider-container">
+                                <img src="images/pantalon_image.png" alt="Pantalón a medida" class="slider-img active">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Camisas -->
+                <div class="category-panel" id="camisas">
+                    <div class="category-info">
+                        <div class="category-text">
+                            <h3>Camisas Personalizadas</h3>
+                            <p>Camisas de vestir con detalles únicos. Puños, cuellos y cortes diseñados especialmente para tu estilo. Telas de primera calidad y acabados impecables.</p>
+                            <a href="https://wa.me/593996976759?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20las%20camisas%20personalizadas" class="category-cta" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                Consultar Camisas
+                            </a>
+                        </div>
+                        <div class="category-slider">
+                            <div class="slider-container">
+                                <img src="images/camisa_image.png" alt="Camisa personalizada" class="slider-img active">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Chaquetas -->
+                <div class="category-panel" id="chaquetas">
+                    <div class="category-info">
+                        <div class="category-text">
+                            <h3>Chaquetas Elegantes</h3>
+                            <p>Chaquetas versátiles que combinan elegancia y funcionalidad. Perfectas para el día a día profesional o eventos especiales. Diseño contemporáneo con toque clásico.</p>
+                            <a href="https://wa.me/593996976759?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20las%20chaquetas%20a%20medida" class="category-cta" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                Consultar Chaquetas
+                            </a>
+                        </div>
+                        <div class="category-slider">
+                            <div class="slider-container">
+                                <img src="images/chaqueta_image.png" alt="Chaqueta elegante" class="slider-img active">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Accesorios -->
+                <div class="category-panel" id="accesorios">
+                    <div class="category-info">
+                        <div class="category-text">
+                            <h3>Accesorios Distinguidos</h3>
+                            <p>Complementa tu look con nuestros accesorios exclusivos: corbatas de seda, pañuelos de bolsillo, gemelos y más. Los detalles que marcan la diferencia.</p>
+                            <a href="https://wa.me/593996976759?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20los%20accesorios%20disponibles" class="category-cta" target="_blank">
+                                <i class="fab fa-whatsapp"></i>
+                                Consultar Accesorios
+                            </a>
+                        </div>
+                        <div class="category-slider">
+                            <div class="slider-container">
+                                <img src="images/accesorios_image_1.png" alt="Accesorios elegantes" class="slider-img active">
+                                <img src="images/accesorios_image_2.png" alt="Corbatas y accesorios" class="slider-img">
+                                <img src="images/accesorios_image_3.png" alt="Zapatos de vestir" class="slider-img">
+                            </div>
+                            <div class="slider-controls">
+                                <button class="slider-btn prev"><i class="fas fa-chevron-left"></i></button>
+                                <button class="slider-btn next"><i class="fas fa-chevron-right"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Testimonios -->
+    <section class="testimonials" id="testimonios">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Vestir a 3 Generaciones Dice Más que Mil Palabras</h2>
+                <p class="section-subtitle">La confianza de nuestros clientes es nuestro mayor orgullo</p>
+            </div>
+            
+            <div class="testimonials-content">
+                <div class="testimonials-image">
+                    <img src="images/testimonios_image_1.png" alt="3 generaciones de clientes" class="testimonials-img">
+                </div>
+                
+                <div class="testimonials-slider">
+                    <div class="testimonial-card active">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Mi abuelo, mi padre y ahora yo, todos hemos confiado en Confecciones Arévalo. La calidad y el servicio personalizado son incomparables."</p>
+                        <div class="testimonial-author">
+                            <strong>Carlos Mendoza</strong>
+                            <span>Cliente desde 1995</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"Cada traje es una obra de arte. La atención al detalle y el ajuste perfecto hacen que me sienta seguro y elegante en cada ocasión especial."</p>
+                        <div class="testimonial-author">
+                            <strong>Roberto Silva</strong>
+                            <span>Empresario</span>
+                        </div>
+                    </div>
+                    
+                    <div class="testimonial-card">
+                        <div class="stars">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                        <p class="testimonial-text">"La tradición familiar se nota en cada puntada. Son 57 años de experiencia que se reflejan en la calidad excepcional de sus trajes."</p>
+                        <div class="testimonial-author">
+                            <strong>Miguel Herrera</strong>
+                            <span>Abogado</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="testimonials-controls">
+                    <button class="testimonial-btn prev"><i class="fas fa-chevron-left"></i></button>
+                    <button class="testimonial-btn next"><i class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección del Proceso -->
+    <section class="process" id="proceso">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Nuestro Proceso de Confección</h2>
+                <p class="section-subtitle">3 pasos para obtener tu traje personalizado perfecto</p>
+            </div>
+            
+            <div class="process-tabs">
+                <button class="process-tab active" data-step="1">
+                    <span class="step-number">1</span>
+                    <span class="step-title">Consulta y Medidas</span>
+                </button>
+                <button class="process-tab" data-step="2">
+                    <span class="step-number">2</span>
+                    <span class="step-title">Confección</span>
+                </button>
+                <button class="process-tab" data-step="3">
+                    <span class="step-number">3</span>
+                    <span class="step-title">Entrega Final</span>
+                </button>
+            </div>
+            
+            <div class="process-content">
+                <div class="process-step active" id="step-1">
+                    <div class="step-info">
+                        <div class="step-text">
+                            <h3>Consulta Personalizada y Toma de Medidas</h3>
+                            <p>Comenzamos con una consulta detallada donde conocemos tus preferencias de estilo, ocasiones de uso y necesidades específicas. Nuestro maestro sastre toma más de 20 medidas precisas para garantizar un ajuste perfecto. Seleccionamos juntos las mejores telas y detalles que reflejen tu personalidad.</p>
+                            <ul class="step-features">
+                                <li><i class="fas fa-check"></i> Consulta personalizada de estilo</li>
+                                <li><i class="fas fa-check"></i> Más de 20 medidas precisas</li>
+                                <li><i class="fas fa-check"></i> Selección de telas premium</li>
+                                <li><i class="fas fa-check"></i> Asesoría en detalles y acabados</li>
+                            </ul>
+                        </div>
+                        <div class="step-image">
+                            <img src="images/proceso_image_1.png" alt="Toma de medidas" class="process-img">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="process-step" id="step-2">
+                    <div class="step-info">
+                        <div class="step-text">
+                            <h3>Confección Artesanal</h3>
+                            <p>Nuestros maestros sastres, con décadas de experiencia, confeccionan tu traje utilizando técnicas tradicionales combinadas con innovaciones modernas. Cada puntada es cuidadosamente ejecutada a mano, garantizando la más alta calidad y durabilidad. El proceso toma entre 2-3 semanas para asegurar la perfección.</p>
+                            <ul class="step-features">
+                                <li><i class="fas fa-check"></i> Confección 100% artesanal</li>
+                                <li><i class="fas fa-check"></i> Técnicas tradicionales de sastrería</li>
+                                <li><i class="fas fa-check"></i> Control de calidad en cada etapa</li>
+                                <li><i class="fas fa-check"></i> Tiempo de confección: 2-3 semanas</li>
+                            </ul>
+                        </div>
+                        <div class="step-image">
+                            <img src="images/proceso_image_2.png" alt="Confección artesanal" class="process-img">
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="process-step" id="step-3">
+                    <div class="step-info">
+                        <div class="step-text">
+                            <h3>Prueba Final y Entrega</h3>
+                            <p>Realizamos una prueba final para verificar que cada detalle sea perfecto. Hacemos los ajustes menores necesarios y te entregamos tu traje con una garantía de satisfacción total. Incluimos consejos de cuidado y mantenimiento para que tu inversión perdure por años.</p>
+                            <ul class="step-features">
+                                <li><i class="fas fa-check"></i> Prueba final personalizada</li>
+                                <li><i class="fas fa-check"></i> Ajustes menores incluidos</li>
+                                <li><i class="fas fa-check"></i> Garantía de satisfacción</li>
+                                <li><i class="fas fa-check"></i> Consejos de cuidado incluidos</li>
+                            </ul>
+                        </div>
+                        <div class="step-image">
+                            <img src="images/proceso_image_3.png" alt="Prueba final" class="process-img">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="process-cta">
+                <a href="https://wa.me/593996976759?text=Hola,%20me%20interesa%20conocer%20más%20sobre%20el%20proceso%20de%20confección" class="cta-button" target="_blank">
+                    <i class="fas fa-info-circle"></i>
+                    Conoce Nuestro Proceso
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sección de Ideas de Outfits -->
+    <section class="outfits" id="outfits">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ideas de Outfits</h2>
+                <p class="section-subtitle">Inspírate con nuestras propuestas de estilo para cada ocasión</p>
+            </div>
+            
+            <div class="outfits-gallery">
+                <div class="outfit-item">
+                    <img src="images/outfit/outfit1.webp" alt="Outfit 1" class="outfit-img">
+                    <div class="outfit-overlay">
+                        <h4>Outfit 1</h4>
+                        <p>Descripción breve del outfit 1</p>
+                    </div>
+                </div>
+                <div class="outfit-item">
+                    <img src="images/outfit/outfit2.webp" alt="Outfit 2" class="outfit-img">
+                    <div class="outfit-overlay">
+                        <h4>Outfit 2</h4>
+                        <p>Descripción breve del outfit 2</p>
+                    </div>
+                </div>
+                <div class="outfit-item">
+                    <img src="images/outfit/outfit3.webp" alt="Outfit 3" class="outfit-img">
+                    <div class="outfit-overlay">
+                        <h4>Outfit 3</h4>
+                        <p>Descripción breve del outfit 3</p>
+                    </div>
+                </div>
+                <div class="outfit-item">
+                    <img src="images/outfit/outfit4.webp" alt="Outfit 4" class="outfit-img">
+                    <div class="outfit-overlay">
+                        <h4>Outfit 4</h4>
+                        <p>Descripción breve del outfit 4</p>
+                    </div>
+                </div>
+                <div class="outfit-item">
+                    <img src="images/outfit/outfit5.webp" alt="Outfit 5" class="outfit-img">
+                    <div class="outfit-overlay">
+                        <h4>Outfit 5</h4>
+                        <p>Descripción breve del outfit 5</p>
+                    </div>
+                </div>
+                <div class="outfit-item">
+                    <img src="images/outfit/outfit6.webp" alt="Outfit 6" class="outfit-img">
+                    <div class="outfit-overlay">
+                        <h4>Outfit 6</h4>
+                        <p>Descripción breve del outfit 6</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA Section -->
+    <section class="final-cta">
+        <div class="container">
+            <h2 class="cta-title">¿Te gustaron nuestros Outfits?</h2>
+            <p class="cta-subtitle">Agenda tu llamada y descubre cómo podemos ayudarte a crear el look perfecto.</p>
+            <a href="https://wa.me/593996976759?text=Hola,%20me%20interesa%20agendar%20una%20llamada%20para%20conocer%20más%20sobre%20sus%20servicios" class="cta-button" target="_blank">
+                <i class="fas fa-phone"></i>
+                Agenda tu llamada
+            </a>
+        </div>
+    </section>
+
+    <!-- Contacto Section -->
+    <section class="contacto" id="contacto">
+        <div class="container">
+            <div class="contacto-left">
+                <h2 class="section-title">Contáctanos</h2>
+                <p class="section-subtitle">Estamos aquí para ayudarte con cualquier consulta o solicitud.</p>
+                <div class="contacto-details">
+                    <p><strong>Teléfono:</strong> +593 99 697 6759</p>
+                    <p><strong>Email:</strong> contacto@confeccionesarevalo.com</p>
+                    <p><strong>Dirección:</strong> Loja, Ecuador</p>
+                    <div class="social-media">
+                        <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook"></i></a>
+                        <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                        <a href="https://twitter.com" target="_blank"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+                <div class="contacto-map">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.9999999999995!2d-78.49999999999999!3d-0.18099999999999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2z0KfQsNCy0LDRgNCw!5e0!3m2!1sen!2sec!4v1639999999999" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+                </div>
+            </div>
+            <div class="contacto-right">
+                <h2 class="section-title">Formulario de Contacto</h2>
+                <form>
+                    <div class="form-group">
+                        <input type="text" placeholder="Nombre completo" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Mensaje" rows="4" required></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Enviar</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/logo.jpg" alt="Confecciones Arévalo" class="footer-logo-img">
+                        <p>57 años vistiendo a 3 generaciones con la más alta calidad en sastrería</p>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Navegación</h4>
+                    <ul class="footer-links">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#categorias">Productos</a></li>
+                        <li><a href="#proceso">Proceso</a></li>
+                        <li><a href="#testimonios">Testimonios</a></li>
+                        <li><a href="#outfits">Ideas</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Productos</h4>
+                    <ul class="footer-links">
+                        <li><a href="#categorias" data-category="ternos">Ternos</a></li>
+                        <li><a href="#categorias" data-category="pantalones">Pantalones</a></li>
+                        <li><a href="#categorias" data-category="camisas">Camisas</a></li>
+                        <li><a href="#categorias" data-category="chaquetas">Chaquetas</a></li>
+                        <li><a href="#categorias" data-category="accesorios">Accesorios</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contacto</h4>
+                    <div class="contact-info">
+                        <p><i class="fab fa-whatsapp"></i> +593 99 697 6759</p>
+                        <a href="https://wa.me/593996976759" class="contact-btn" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            Escribir por WhatsApp
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>Diseñado por @cesarreyesjaramillo.com 2025 Confecciones Arévalo. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Panel de contacto lateral -->
+    <div class="contact-sidebar" id="contactSidebar">
+        <div class="contact-panel" id="contactPanel">
+            <div class="contact-panel-header">
+                <h3>Contáctanos</h3>
+                <button class="close-contact" id="closeContact">&times;</button>
+            </div>
+            
+            <div class="contact-panel-content">
+                <div class="contact-info-section">
+                    <div class="contact-item">
+                        <i class="fas fa-phone"></i>
+                        <div>
+                            <strong>+593 99 697 6759</strong>
+                            <p>Llámanos directamente</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i class="fab fa-whatsapp"></i>
+                        <div>
+                            <strong>WhatsApp</strong>
+                            <p>Chatea con nosotros</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-form-section">
+                    <h4>Agenda una Cita</h4>
+                    <p>Déjanos tus datos y te contactaremos</p>
+                    
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" placeholder="Nombre completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="tel" placeholder="Teléfono" required>
+                        </div>
+                        <div class="form-group">
+                            <select required>
+                                <option value="">Servicio de interés</option>
+                                <option value="ternos">Ternos a medida</option>
+                                <option value="pantalones">Pantalones</option>
+                                <option value="camisas">Camisas</option>
+                                <option value="chaquetas">Chaquetas</option>
+                                <option value="accesorios">Accesorios</option>
+                                <option value="consulta">Consulta general</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Mensaje (opcional)" rows="3"></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn">Enviar Solicitud</button>
+                    </form>
+                </div>
+                
+                <div class="contact-actions">
+                    <a href="https://wa.me/593996976759?text=Hola,%20me%20interesa%20agendar%20una%20cita%20para%20un%20traje%20a%20medida" class="contact-action-btn whatsapp-btn" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        Escribir por WhatsApp
+                    </a>
+                    <button class="contact-action-btn phone-btn" id="copyPhoneBtn">
+                        <i class="fas fa-copy"></i>
+                        Copiar Teléfono
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
